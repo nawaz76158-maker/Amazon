@@ -30,7 +30,7 @@ This is a frontend-only clone built for learning purposes. Images sourced from t
 
 ## 🔗 More Projects
 
-Check out my other work: [github.com/nawaz76158-maker](https://github.com/nawaz76158-maker)
+Check out my other work: [github.com/mdnawaz-dev](https://github.com/mdnawaz-dev)
 
 ## 👤 Built By
 
